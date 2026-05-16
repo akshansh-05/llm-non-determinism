@@ -1,0 +1,35 @@
+# Vivado generated files
+*.jou
+*.log
+*.str
+*.pb
+*.wdb
+.Xil/
+*.bit
+*.ltx
+*.mcs
+*.prm
+*.xsa
+vivado_*.backup.jou
+vivado_*.backup.log
+
+# Vivado cache and runs (keep .xpr and srcs only)
+*.cache/
+*.runs/
+*.ip_user_files/
+*.hw/
+*.sim/waveforms/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+
+# Tournament runtime outputs (generated at runtime)
+compiler/results/
+
+# OS
+.DS_Store
+Thumbs.db
